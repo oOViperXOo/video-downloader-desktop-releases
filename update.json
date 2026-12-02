@@ -1,9 +1,13 @@
 {
   "schema_version": 1,
-  "version": "1.7.0",
-  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.0",
-  "notes": "### New\n- **Faster big lists.** Adding a long playlist no longer freezes the window. Rows appear straight away and Rima reads each video's qualities in the background, visible rows first, a few at a time and at low priority. Add several links reads a few links at once and keeps your order.\n- **Select several downloads and act on them together.** Ctrl+click, Shift+click or Ctrl+A, then use the bar above the list or right-click: start, pause, retry failed, move to queue, set quality, include in Start all, copy links, cancel, remove or delete files.\n- **One right-click menu for each download.** The Download options window, Change URL and the usual actions are all there, and the three dots on each row are gone. Change URL keeps your partly downloaded data when the new link is the same file, or the same video in the same format.\n- **Row numbers and a progress circle.** Each row is numbered, and a small circle shows the progress and takes less room.\n- **To tray next to the window buttons.** Rima now has its own title bar with a tray button beside minimize, maximize and close. If you prefer the standard Windows title bar, turn on Use the system title bar in Settings.\n- **Add button arrow.** Add several links, Open .torrent file and Download pasted link as a file are now under the arrow next to Add.\n\n### Improved\n- **Cleaner app menu** in a clearer order. The log moved to a Show log button in About.\n\n### Fixed\n- **The update window could not be closed.** Close, Later, Escape and the window's X now work in every state.",
+  "version": "1.7.1",
+  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.1",
+  "notes": "### Improved\n- **Cleaner Add button.** Add and its arrow are now one joined button. The arrow turns upward while the menu is open, and Add several links, Open .torrent file and Download pasted link as a file each have an icon.",
   "changelog": [
+    {
+      "version": "1.7.1",
+      "notes": "### Improved\n- **Cleaner Add button.** Add and its arrow are now one joined button. The arrow turns upward while the menu is open, and Add several links, Open .torrent file and Download pasted link as a file each have an icon."
+    },
     {
       "version": "1.7.0",
       "notes": "### New\n- **Faster big lists.** Adding a long playlist no longer freezes the window. Rows appear straight away and Rima reads each video's qualities in the background, visible rows first, a few at a time and at low priority. Add several links reads a few links at once and keeps your order.\n- **Select several downloads and act on them together.** Ctrl+click, Shift+click or Ctrl+A, then use the bar above the list or right-click: start, pause, retry failed, move to queue, set quality, include in Start all, copy links, cancel, remove or delete files.\n- **One right-click menu for each download.** The Download options window, Change URL and the usual actions are all there, and the three dots on each row are gone. Change URL keeps your partly downloaded data when the new link is the same file, or the same video in the same format.\n- **Row numbers and a progress circle.** Each row is numbered, and a small circle shows the progress and takes less room.\n- **To tray next to the window buttons.** Rima now has its own title bar with a tray button beside minimize, maximize and close. If you prefer the standard Windows title bar, turn on Use the system title bar in Settings.\n- **Add button arrow.** Add several links, Open .torrent file and Download pasted link as a file are now under the arrow next to Add.\n\n### Improved\n- **Cleaner app menu** in a clearer order. The log moved to a Show log button in About.\n\n### Fixed\n- **The update window could not be closed.** Close, Later, Escape and the window's X now work in every state."
@@ -31,16 +35,12 @@
     {
       "version": "1.2.0",
       "notes": "- Named queues: separate downloads into named tabs with optional per-queue start times and quiet hours; global quiet hours always apply on top. Move items between queues from the row menu.\n- Subscriptions: follow channels and playlists with scheduled checks. New videos arrive review-first by default, or start automatically per subscription. The first check previews a few recent uploads instead of the full backlog.\n- When downloads finish: optionally close the app, sleep, shut down or lock when the queue drains (Windows and Linux). Sleep, shutdown and lock show a 60-second cancellable warning; any new download cancels the countdown.\n- Trim: optionally download only a chosen time range of a video.\n- Engine updates: check for and install yt-dlp engine updates from Settings (Windows and Linux).\n- Repairs: dropping links works over the whole queue area, the System theme follows OS changes, Settings opens compact, and large playlists load progressively.\n- Stability: quitting during a background subscription check no longer crashes.\n- macOS: this release builds and runs, but the engine updater and the sleep/shutdown/lock finish actions are not available on macOS in this version.\n\nWindows x64, Linux and macOS (Apple silicon). Download only media you have permission to save. No DRM bypass. Production builds are unsigned; updates use the checksum-verified full-installer fallback, not differential updates."
-    },
-    {
-      "version": "1.1.0",
-      "notes": "- Renamed the visible app, installer, Windows metadata and browser companion to Rima Video Downloader.\n- Fixed dropped/batch links being replaced by unrelated clipboard suggestions. Batch inspection starts only after the link dialog closes.\n- Failed video inspections show the service error rather than an empty-response JSON parser error.\n- Added a separate Minimize to tray button. Normal minimize stays on the taskbar, even with an older tray preference saved.\n- Preserved existing AppData settings, queue, history, browser pairing, executable and installation identity.\n- Includes the reviewed per-user installer and consent-based updater work. Production builds are unsigned. Without a production TUF trust root, updates use the checksum-verified full-installer fallback, not differential updates.\n\nWindows x64. Download only media you have permission to save. No DRM bypass."
     }
   ],
   "min_version": "1.4.1",
   "installer": {
-    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.0/RimaVideoDownloader-Setup.exe",
-    "sha256": "b1eac26c502b1d2d2da622d1119282baf936044510dcc5ec110c6dd564701925",
-    "size_bytes": 96094037
+    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.1/RimaVideoDownloader-Setup.exe",
+    "sha256": "36d9e547b3d01b3f86ce1f584ea9c1b354509a1f9baa3073fa2562733619dae8",
+    "size_bytes": 96093642
   }
 }
