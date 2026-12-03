@@ -1,9 +1,13 @@
 {
   "schema_version": 1,
-  "version": "1.7.1",
-  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.1",
-  "notes": "### Improved\n- **Cleaner Add button.** Add and its arrow are now one joined button. The arrow turns upward while the menu is open, and Add several links, Open .torrent file and Download pasted link as a file each have an icon.",
+  "version": "1.7.2",
+  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.2",
+  "notes": "### Fixed\n- **The Add arrow looked wrong in 1.7.1.** It was a shorter, fully rounded pill with a gap. Add and its arrow are now one joined button of the same height, in your accent colour, with a thin divider.",
   "changelog": [
+    {
+      "version": "1.7.2",
+      "notes": "### Fixed\n- **The Add arrow looked wrong in 1.7.1.** It was a shorter, fully rounded pill with a gap. Add and its arrow are now one joined button of the same height, in your accent colour, with a thin divider."
+    },
     {
       "version": "1.7.1",
       "notes": "### Improved\n- **Cleaner Add button.** Add and its arrow are now one joined button. The arrow turns upward while the menu is open, and Add several links, Open .torrent file and Download pasted link as a file each have an icon."
@@ -31,16 +35,12 @@
     {
       "version": "1.3.2",
       "notes": "- Block updates: installed copies download only the parts of the app that changed instead of the whole installer. A signed manifest pins the block map; every block and file is verified before anything is installed.\n- Cleaner installs: the installer is install-only (the single-file Portable EXE is discontinued), Qt translation files are no longer bundled, update staging files are removed after an update, and the uninstaller removes exactly the files of the version that is installed, including files added by in-app updates.\n- Browser extension: bundled with the app, with Open extension folder and Copy folder path in Settings, a copyable pairing dialog, and a clearer, light/dark popup.\n- Optional Start with Windows (opens minimized to the tray).\n- If FFmpeg is ever missing, the app offers a checksum-verified download from Settings > General.\n- Names: the app now installs to `%LOCALAPPDATA%\\Programs\\ELADWYSOFT\\RimaVideoDownloader`, the executable is `RimaVideoDownloader.exe`, the publisher is ELADWYSOFT, and every Orvanta name is gone from the installer, registry entries and file properties. Setup offers to remove an earlier installation; settings, queue and history are kept.\n- New update signing key: this release embeds a new public key, so updates are now verified against the new key. Copies older than 1.3.2 cannot update in place (new key, folder and executable name) and must install this release once from the download page; later updates are automatic again.\n- Dark-theme checkboxes are now visible; the main menu button has a tooltip.\n\nWindows x64 only for installer updates. Download only media you have permission to save. No DRM bypass. Builds are unsigned."
-    },
-    {
-      "version": "1.2.0",
-      "notes": "- Named queues: separate downloads into named tabs with optional per-queue start times and quiet hours; global quiet hours always apply on top. Move items between queues from the row menu.\n- Subscriptions: follow channels and playlists with scheduled checks. New videos arrive review-first by default, or start automatically per subscription. The first check previews a few recent uploads instead of the full backlog.\n- When downloads finish: optionally close the app, sleep, shut down or lock when the queue drains (Windows and Linux). Sleep, shutdown and lock show a 60-second cancellable warning; any new download cancels the countdown.\n- Trim: optionally download only a chosen time range of a video.\n- Engine updates: check for and install yt-dlp engine updates from Settings (Windows and Linux).\n- Repairs: dropping links works over the whole queue area, the System theme follows OS changes, Settings opens compact, and large playlists load progressively.\n- Stability: quitting during a background subscription check no longer crashes.\n- macOS: this release builds and runs, but the engine updater and the sleep/shutdown/lock finish actions are not available on macOS in this version.\n\nWindows x64, Linux and macOS (Apple silicon). Download only media you have permission to save. No DRM bypass. Production builds are unsigned; updates use the checksum-verified full-installer fallback, not differential updates."
     }
   ],
   "min_version": "1.4.1",
   "installer": {
-    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.1/RimaVideoDownloader-Setup.exe",
-    "sha256": "36d9e547b3d01b3f86ce1f584ea9c1b354509a1f9baa3073fa2562733619dae8",
-    "size_bytes": 96093642
+    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.2/RimaVideoDownloader-Setup.exe",
+    "sha256": "cd8db9822125c91f13b0376dbd57389b2db7051181c678daf34d59d26037c2ea",
+    "size_bytes": 96079371
   }
 }
