@@ -1,9 +1,13 @@
 {
   "schema_version": 1,
-  "version": "1.7.3",
-  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.3",
-  "notes": "### New\n- **Copy error report.** When a link can't be read, the message has a button that copies the versions, the failing step and the reason. Web addresses, site names, video IDs and folders are removed. The same button is in the log window (About, Show log). Read the report before sending it.\n\n### Fixed\n- **\"Could not read this URL\" hid the real reason.** Rima now shows the download engine's own error and writes it to the log, which used to stay empty.",
+  "version": "1.7.4",
+  "download_url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/tag/v1.7.4",
+  "notes": "### New\n- **Connect like a web browser.** Some sites cut off download tools. When a connection is reset, Rima now tries once more the way Chrome connects. You can also turn this on for every link in Settings, under Login and network. It does not help with every site.\n\n### Good to know\n- The installer is a few megabytes larger, because it now includes the component this needs (curl_cffi).",
   "changelog": [
+    {
+      "version": "1.7.4",
+      "notes": "### New\n- **Connect like a web browser.** Some sites cut off download tools. When a connection is reset, Rima now tries once more the way Chrome connects. You can also turn this on for every link in Settings, under Login and network. It does not help with every site.\n\n### Good to know\n- The installer is a few megabytes larger, because it now includes the component this needs (curl_cffi)."
+    },
     {
       "version": "1.7.3",
       "notes": "### New\n- **Copy error report.** When a link can't be read, the message has a button that copies the versions, the failing step and the reason. Web addresses, site names, video IDs and folders are removed. The same button is in the log window (About, Show log). Read the report before sending it.\n\n### Fixed\n- **\"Could not read this URL\" hid the real reason.** Rima now shows the download engine's own error and writes it to the log, which used to stay empty."
@@ -31,16 +35,12 @@
     {
       "version": "1.4.1",
       "notes": "### Fixed\n- **In-app updates now work.** The helper that copies the new files in after you choose Install and restart never started, so updates from 1.3.2 and 1.4.0 did nothing. It now starts correctly, runs without any window, writes a log to `update-install.log` in the install folder and shows a normal message if something goes wrong.\n- **Browser extension warning.** Chrome and Edge no longer show the warning about `background.scripts`. Open extension folder also creates a separate `browser-extension-firefox` folder with the manifest Firefox needs. Extension 0.2.1.\n\n### Good to know\n- Copies of 1.3.2 and 1.4.0 cannot update themselves. Install this version once from the download page; Setup keeps your settings and clears the leftover lock a failed attempt may have left.\n- Everything from 1.4.0 is included."
-    },
-    {
-      "version": "1.4.0",
-      "notes": "### New\n- **Download button on videos.** A Download button appears over a video on the page once something downloadable is found. Click it to see the available qualities with their sizes and pick one: Rima queues that exact quality and starts it. On pages the app cannot read, it lists the media files the extension detected instead. You can turn it off in the extension options. Extension 0.2.0.\n- **Accent color.** Settings > General has a new Accent color option: App (the built-in teal) or System (your Windows accent, updated live). System accents are adjusted so text stays readable in light and dark mode.\n- **Guided scheduling.** Settings > Schedule and updates and each queue's Edit dialog now use a calendar, quick choices, quiet-hour presets, time dropdowns and a plain-language summary of what will happen. Saved schedules keep working."
     }
   ],
   "min_version": "1.4.1",
   "installer": {
-    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.3/RimaVideoDownloader-Setup.exe",
-    "sha256": "a3bbe0bd04a4ed0c88c4a88fa14df0aaa48f0d953aa4224f920f9511aa5ed7c0",
-    "size_bytes": 96095005
+    "url": "https://github.com/oOViperXOo/video-downloader-desktop-releases/releases/download/v1.7.4/RimaVideoDownloader-Setup.exe",
+    "sha256": "10c6f4369b331d4adc95535aa539aae7de4f9071692025e37e6738def8fc836f",
+    "size_bytes": 97716902
   }
 }
